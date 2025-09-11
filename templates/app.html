@@ -1,0 +1,73 @@
+<html lang="en">
+<head>
+  <title>lovecalc</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #fff;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+
+    form {
+      background: rgba(255,255,255,0.2);
+      padding: 20px;
+      border-radius: 20px;
+      display: flex;
+      gap: 10px;
+      backdrop-filter: blur(6px);
+    }
+
+    input {
+      padding: 10px;
+      border: none;
+      border-radius: 12px;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    button {
+      background: #ff477e;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      color: white;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.2);
+      background: #ff1c63;
+    }
+
+    #rezultat {
+      margin-top: 20px;
+      font-size: 1.5rem;
+      color: white;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>lovecalc</h1>
+  <form action="/" method="post">
+      <input type="text" name="ime1" placeholder="Your name">
+      <input type="text" name="ime2" placeholder="Their name">
+      <button type="submit">❤</button>
+  </form>
+  <p id="rezultat"> {{rezultat}} </p>
+</body>
+</html>
